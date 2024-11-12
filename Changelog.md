@@ -1,3 +1,22 @@
+Version 0.2.0
+## UI
+Corrected Photo Display Sizing UI
+Added Inventory HUD
+
+## Gameplay
+Added Inventory
+ - Added Photo Collection Counter
+## Level
+Added Barriers
+# Version 0.1.4
+## UI
+Added Padlock UI
+ - Added Padlock Display
+ - Added Buttons
+## Gameplay
+Added Padlock Puzzle
+ - Added Padlock Collider
+ - Added Door animation Trigger
 # Version 0.1.3
 ## Gameplay
 Added Preasure Pad Puzzle
