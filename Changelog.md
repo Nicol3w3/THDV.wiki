@@ -1,4 +1,30 @@
-# Versin 0.1
+# Version 0.1.3
+## Gameplay
+Added Preasure Pad Puzzle
+ - Added Pick Up and Drop Items
+ - Added Pad Scripts
+ - Added Door Animation Trigger
+## Level
+Improve House segment
+ - Improve Stairs
+ - Added Doors and Door Animations
+# Version 0.1.2
+## UI
+Added Photo Scriptable Object Logic
+Added Photo Display Canvas
+
+# Version 0.1.1
+## UI
+Added Main Menu Scene
+ - PlayButton
+ - Quit Button
+Added Pause Menu
+ - Resume Button
+ - Quit Button
+Added Tutorial Pop Up
+
+
+# Version 0.1
 ## Player
 Added movement mechanics
 
