@@ -1,4 +1,4 @@
-Version 0.2.0
+#Version 0.2.0
 ## UI
 Corrected Photo Display Sizing UI
 Added Inventory HUD
